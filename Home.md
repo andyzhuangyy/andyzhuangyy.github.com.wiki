@@ -17,8 +17,12 @@ wiki 和博客的区别是，wiki 更像是一个碎片化记录的地方，博�
 
 ### 数据库
 
+#### Redis
+
+* [详解 redis info](redis_info)
+
 * MySQL
-* Redis
+
 * MongoDB
 
 ### 算法
@@ -33,6 +37,5 @@ wiki 和博客的区别是，wiki 更像是一个碎片化记录的地方，博�
 
 ## 读书笔记
 记录读书的笔记
-
 
 
