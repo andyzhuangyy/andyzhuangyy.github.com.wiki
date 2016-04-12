@@ -19,7 +19,7 @@ wiki 和博客的区别是，wiki 更像是一个碎片化记录的地方，博�
 
 #### Redis
 
-* [详解 redis info](redis_info)
+* [详解 redis info](redis-info)
 
 * MySQL
 
