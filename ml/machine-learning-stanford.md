@@ -4,3 +4,56 @@ from 2016.05.09
 
 link: <https://www.coursera.org/learn/machine-learning>
 
+## 1. 第一周
+
+>Tom Mitchell provides a more modern definition: "A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E."
+
+Example: playing checkers.
+
+* E = the experience of playing many games of checkers
+* T = the task of playing checkers.
+* P = the probability that the program will win the next game.
+
+
+入门,什么是机器学习:
+
+* 垃圾邮件处理
+* 自然语言处理
+* 搜索引擎
+
+### 1.1 supervised learning 监督学习
+
+* 回归问题. 房屋价格评估, 给定了房屋面积和价格,预测给定的面积对应的价格. 
+* 分类问题. 肿瘤推测.
+
+* 垃圾邮件分类.
+* 根据病人检查结果是否有糖尿病的关系的历史分类, 来判断新病人是否有糖尿病.
+
+Training set.
+
+### 1.2 无监督学习
+
+* 聚类算法
+* social network analysis
+* 网页分类
+* market segmentation 市场划分
+* orgnize computing clusters
+* 天文数据分析 Astonomical data analysis
+
+cocktail party problem 鸡尾酒问题算法,分离声音
+
+    [w,s,v] = svn((repment(sum(x.*x, 1), size(x, 1), 1).*x) *x');
+    
+svn 是什么? 奇异解,解线性方程, 在 octave 里面有直接的函数
+
+### 工具
+
+octave
+
+在工程上一般都先用octave 进行模拟,建模,这样速度会非常快,会更有效率学习一些机器学习的东西. 等需要实用的时候,再使用c++或者java进行实现.
+
+
+
+
+
+
