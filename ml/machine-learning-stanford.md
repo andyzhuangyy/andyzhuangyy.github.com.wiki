@@ -53,7 +53,19 @@ octave
 在工程上一般都先用octave 进行模拟,建模,这样速度会非常快,会更有效率学习一些机器学习的东西. 等需要实用的时候,再使用c++或者java进行实现.
 
 
+### model and cost function
+
+    training set -> learning algorithm 
+                        |
+                        v
+    size of house->     h   ->  estimated price   
+           
+    h is the hypothesis. h is the maps from x's to y's
+    
+h(x) = ø0 + ø1x
 
 
 
+          
+          
 
