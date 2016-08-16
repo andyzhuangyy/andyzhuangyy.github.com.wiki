@@ -4,6 +4,12 @@ from 2016.05.09
 
 link: <https://www.coursera.org/learn/machine-learning>
 
+resource: <https://share.coursera.org/wiki/index.php/ML:Main>
+
+其他有用资源: <https://share.coursera.org/wiki/index.php/ML:Useful_Resources>
+
+testcase: <https://www.coursera.org/learn/machine-learning/discussions/all/threads/0SxufTSrEeWPACIACw4G5w>
+
 ## 1. 第一周
 
 >Tom Mitchell provides a more modern definition: "A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E."
@@ -30,6 +36,11 @@ Example: playing checkers.
 * 根据病人检查结果是否有糖尿病的关系的历史分类, 来判断新病人是否有糖尿病.
 
 Training set.
+
+训练集, 根据训练集
+
+
+    线性回归!!!
 
 ### 1.2 无监督学习
 
@@ -64,8 +75,16 @@ octave
     
 h(x) = ø0 + ø1x
 
+hypothosis: 假设
 
+## cost function
+
+线性回归. 回归问题,通过训练集,来确定.
+
+代价函数,平方差代价函数,求平方误差代价函数的最小值.
+
+代价函数是干什么的
 
           
-          
+
 
